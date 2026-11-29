@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Intelligent men are cruel. Stupid men are monstrously cruel. — Jack London”
+> “For your life to be great, your faith must be bigger than your fear. — Robin Sharma”
  
 
 -----
