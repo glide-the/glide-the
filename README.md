@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “For your life to be great, your faith must be bigger than your fear. — Robin Sharma”
+> “The biggest mistake we could ever make in our lives is to think we work for anybody but ourselves. — Brian Tracy”
  
 
 -----
