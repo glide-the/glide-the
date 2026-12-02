@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Always seek out the seed of triumph in every adversity. — Og Mandino”
+> “Don't stumble over something that's behind you. — Steve Harvey”
  
 
 -----
