@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Don't stumble over something that's behind you. — Steve Harvey”
+> “Life is a series of choices and all we can do is make them. — Kamal Ravikant”
  
 
 -----
