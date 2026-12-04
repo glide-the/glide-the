@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Life is a series of choices and all we can do is make them. — Kamal Ravikant”
+> “The pessimist complains about the wind; the optimist expects it to change; the realist adjusts the sails. — Colin R. Davis”
  
 
 -----
