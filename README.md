@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “The pessimist complains about the wind; the optimist expects it to change; the realist adjusts the sails. — Colin R. Davis”
+> “If you focus on results and finding shortcuts, you'll get impatient. If you focus on the process and doing the right thing, you'll be unstoppable. — Maxime Lagace”
  
 
 -----
