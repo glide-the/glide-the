@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “What you seek is seeking you. — Rumi”
+> “The sweetest pleasure arises from difficulties overcome. — Publilius Syrus”
  
 
 -----
