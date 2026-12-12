@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Adults are just children who earn money. — Kenneth Branagh”
+> “Man suffers only because he takes seriously what the gods made for fun. — Alan Watts”
  
 
 -----
