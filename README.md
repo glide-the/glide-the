@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “One of the most difficult things is not to change society - but to change yourself. — Nelson Mandela”
+> “No one ever said life was fair. Just Eventful. — Carol Burnett”
  
 
 -----
