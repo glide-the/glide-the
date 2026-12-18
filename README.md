@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “No one ever said life was fair. Just Eventful. — Carol Burnett”
+> “Knowledge has to be improved, challenged, and increased constantly, or it vanishes. — Peter Drucker”
  
 
 -----
