@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Knowledge has to be improved, challenged, and increased constantly, or it vanishes. — Peter Drucker”
+> “The whole world is a series of miracles, but we're so used to them we call them ordinary things. — Hans Christian Andersen”
  
 
 -----
