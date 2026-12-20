@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “The whole world is a series of miracles, but we're so used to them we call them ordinary things. — Hans Christian Andersen”
+> “Family not only needs to consist of merely those whom we share blood, but also of those whom we'd give blood. — Charles Dickens”
  
 
 -----
