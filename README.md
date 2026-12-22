@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Trust is the foundation of great leadership. — Lolly Daskal”
+> “Failure is a great teacher. If you're open to it every mistake has a lesson to offer. — Oprah Winfrey”
  
 
 -----
