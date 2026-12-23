@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Failure is a great teacher. If you're open to it every mistake has a lesson to offer. — Oprah Winfrey”
+> “No one has ever become poor by giving. — Anne Frank”
  
 
 -----
