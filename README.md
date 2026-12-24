@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “No one has ever become poor by giving. — Anne Frank”
+> “Your problem isn't the problem. Your reaction is the problem. — Unknown”
  
 
 -----
