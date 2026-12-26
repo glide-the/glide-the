@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “The season of failure is the best time for sowing the seeds of success. — Paramahansa Yogananda”
+> “We are shaped and fashioned by what we love. — Johann Wolfgang von Goethe”
  
 
 -----
