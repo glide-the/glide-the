@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “We are shaped and fashioned by what we love. — Johann Wolfgang von Goethe”
+> “When everything seems to be going against you, remember that the airplane takes off against the wind, not with it. — Henry Ford”
  
 
 -----
