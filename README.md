@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “When everything seems to be going against you, remember that the airplane takes off against the wind, not with it. — Henry Ford”
+> “Success is the child of drudgery and perseverance. It cannot be coaxed or bribed; pay the price and it is yours. — Orison Swett Marden”
  
 
 -----
