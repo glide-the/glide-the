@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Success is the child of drudgery and perseverance. It cannot be coaxed or bribed; pay the price and it is yours. — Orison Swett Marden”
+> “Perhaps the most tragic thing about mankind is that we are all dreaming about some magical garden over the horizon, instead of enjoying the roses that are right outside today. — Andrew Carnegie”
  
 
 -----
