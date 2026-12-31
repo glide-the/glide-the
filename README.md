@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “A hero is an ordinary person doing things in an extra ordinary way. — Christopher Reeve”
+> “Wherever there is danger, there lurks opportunity; wherever there is opportunity, there lurks danger. The two are inseparable. — Earl Nightingale”
  
 
 -----
