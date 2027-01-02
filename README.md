@@ -41,7 +41,7 @@ Often pierces through the illusions he observes — and tends to get in trouble 
 
 ### 🧭 Motto of the Day
 
-> “Being an intellectual creates a lot of questions and no answers. — David Brinkley”
+> “All know the way; few actually walk it. — Bodhidharma”
  
 
 -----
